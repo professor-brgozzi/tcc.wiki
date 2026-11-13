@@ -19,11 +19,11 @@ Cada aluno trabalha no **seu próprio repositório**, nunca no do professor.
 1. Entre no GitHub com o seu login.
 2. Abra [github.com/professor-brgozzi/tcc](https://github.com/professor-brgozzi/tcc).
 3. Clique no botão verde **Use this template** → **Create a new repository**.
-4. Em **Repository name**, use o padrão `tcc-``n``o``m``e``_``d``o``_``p``r``ojeto` (ex.: `tcc-``s``i``te``-``c``a``s``a``s``-``p``er``n``a``b``uca``n``a``s`). Sem acentos e sem espaços.
+4. Em **Repository name**, use o padrão `tcc-nome_do_projeto` (ex.: `tcc-site-casas-pernabucanas`). Sem acentos e sem espaços.
 5. Deixe como **Public** (necessário para publicar no GitHub Pages grátis).
 6. Clique em **Create repository**.
 
-Pronto: agora existe `github.com/SEU-USUARIO/``tcc-nome_do_projeto`. É nele que você vai trabalhar até o fim.
+Pronto: agora existe `github.com/SEU-USUARIO/tcc-nome_do_projeto`. É nele que você vai trabalhar até o fim.
 
 ## Etapa 2 — Abrir no Codespaces
 
@@ -39,12 +39,12 @@ O Codespaces é o VS Code rodando no navegador, já com o seu projeto aberto.
 
 ## Etapa 3 — Colocar o layout na pasta de modelos
 
-O nome do PNG define o nome da página. Por exemplo: o layout `contato.``p``n``g` vira `contato.html` e `contato.css`.
+O nome do PNG define o nome da página. Por exemplo: o layout `contato.png` vira `contato.html` e `contato.css`.
 
 1. No painel da esquerda (**Explorer**), abra `docs/modelos`.
 2. Arraste o PNG do seu computador para dentro dessa pasta.
 3. Confira o nome: **minúsculo, sem acento, sem espaço**. Use hífen se precisar (ex.: `sobre-nos.jpg`).
-4. Um PNG por página. Comece sempre pela `index.``P``N``G` (página inicial), porque é nela que nascem o cabeçalho e o rodapé das outras páginas.
+4. Um PNG por página. Comece sempre pela `index.`PNG` (página inicial), porque é nela que nascem o cabeçalho e o rodapé das outras páginas.
 
 **Dica:** exporte o layout com largura de 1440 px e no máximo 1 MB. Imagem muito grande deixa a IA mais lenta e pesa no repositório.
 
@@ -54,15 +54,15 @@ O nome do PNG define o nome da página. Por exemplo: o layout `contato.``p``n``g
 
 1. Abra a pasta `.github/prompts`.
 2. Clique com o botão direito em `grid.prompt.md` → **Copy**, depois clique na pasta → **Paste**.
-3. Renomeie a cópia com o nome da sua página:  (Por exemplo: `contato.prompt.md``)`.
+3. Renomeie a cópia com o nome da sua página:  (Por exemplo: `contato.prompt.md`).
 4. Abra o arquivo e use **Ctrl+H** (localizar e substituir):
-   - troque `grid` por `contato`` ``(``o``u`` ``o`` ``n``o``m``e`` ``que voc``ê`` ``de``u para`` ``a`` ``p``agina``)`
+   - troque `grid` por `contato` (ou o nome que você deu para a pagina)
 5. Ajuste o **Objetivo** com uma frase sobre a página (ex.: "Criar a página de contato com formulário e mapa").
 6. Salve (**Ctrl+S**).
 
 **Rodar:**
 
-1. Com o arquivo do prompt aberto, clique no botão **▷ (play)** no canto superior direito do editor. Outra forma: no chat, digite `/contato`.
+1. Com o arquivo do prompt aberto, clique no botão ** ▷ (play)** no canto superior direito do editor. Outra forma: no chat, digite `/contato`.
 2. **Arraste o PNG** de `docs/modelos` para dentro da caixa do chat. Assim você garante que a IA está vendo o layout.
 3. Confira se o modo é **Agent** e envie.
 4. Se o Copilot fizer perguntas, responda. Ele foi instruído a perguntar quando tiver dúvida.
@@ -112,7 +112,7 @@ O Codespaces não é o seu repositório, ou seja, se você não der o comando de
 2. Em **Source**, escolha **GitHub Actions**.
 3. Faça qualquer commit + sync. Acompanhe na aba **Actions**: quando ficar verde, o site está no ar.
 
-Endereço do site: `https://SEU-USUARIO.github.io/``tcc-nome_do_projeto``/`. É esse link que você entrega ao professor.
+Endereço do site: `https://SEU-USUARIO.github.io/tcc-nome_do_projeto/`. É esse link que você entrega ao professor.
 
 ## Problemas comuns
 
